@@ -1,0 +1,58 @@
+{
+  "@@locale": "en",
+  "appTitle": "PDF Pro",
+  "home_title": "PDF Pro",
+  "home_recentFiles": "Recent Files",
+  "home_noRecentFiles": "No recent files",
+  "home_tools": "Tools",
+  "tool_merge": "Merge",
+  "tool_split": "Split",
+  "tool_compress": "Compress",
+  "tool_imageToPdf": "Image to PDF",
+  "tool_pdfToImage": "PDF to Image",
+  "tool_scan": "Scan",
+  "tool_encrypt": "Encrypt",
+  "tool_watermark": "Watermark",
+  "browser_title": "Files",
+  "browser_search": "Search files...",
+  "browser_noFiles": "No PDF files found",
+  "browser_sortByName": "Name",
+  "browser_sortByDate": "Date",
+  "browser_sortBySize": "Size",
+  "viewer_pageOf": "Page {current} of {total}",
+  "@viewer_pageOf": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "viewer_bookmark": "Bookmark",
+  "viewer_removeBookmark": "Remove bookmark",
+  "viewer_search": "Search in PDF",
+  "viewer_noResults": "No results found",
+  "settings_title": "Settings",
+  "settings_theme": "Theme",
+  "settings_themeLight": "Light",
+  "settings_themeDark": "Dark",
+  "settings_themeAmoled": "AMOLED",
+  "settings_themeSystem": "System",
+  "settings_language": "Language",
+  "settings_appLock": "App Lock",
+  "settings_about": "About",
+  "settings_version": "Version {version}",
+  "@settings_version": {
+    "placeholders": {
+      "version": { "type": "String" }
+    }
+  },
+  "common_cancel": "Cancel",
+  "common_save": "Save",
+  "common_delete": "Delete",
+  "common_share": "Share",
+  "common_retry": "Retry",
+  "common_ok": "OK",
+  "error_generic": "Something went wrong",
+  "error_fileNotFound": "File not found",
+  "error_storageFull": "Storage is full",
+  "error_permissionDenied": "Permission denied"
+}

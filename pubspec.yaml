@@ -1,0 +1,63 @@
+name: pdf_pro_editor
+description: "PDF Pro – Complete offline PDF editor, reader & scanner"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Navigation
+  go_router: ^14.2.0
+
+  # Database (Drift + SQLCipher)
+  drift: ^2.15.0
+  sqlite3_flutter_libs: ^0.5.0
+
+  # Local Storage
+  hive_flutter: ^1.1.0
+  # flutter_secure_storage: ^9.0.0  # Re-add in Phase 5 (conflicts with Syncfusion)
+
+  # UI
+  google_fonts: ^6.1.0
+  flutter_animate: ^4.5.0
+
+  # PDF Viewer (Phase 2)
+  syncfusion_flutter_pdfviewer: ^25.1.37
+  syncfusion_flutter_pdf: ^25.1.37
+
+  # Utilities
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+  path_provider: ^2.1.2
+  path: ^1.9.0
+  permission_handler: ^11.3.0
+  share_plus: ^7.2.1
+  intl: ^0.18.1
+  package_info_plus: ^8.0.0
+  device_info_plus: ^9.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  riverpod_generator: ^2.4.0
+  build_runner: ^2.4.8
+  freezed: ^2.4.7
+  json_serializable: ^6.7.1
+  drift_dev: ^2.15.0
+  mocktail: ^1.0.3
+  riverpod_lint: ^2.3.10
+
+flutter:
+  uses-material-design: true
+  generate: true
