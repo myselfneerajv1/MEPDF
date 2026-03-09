@@ -10,7 +10,9 @@ import 'package:go_router/go_router.dart';
 import 'package:pdf_pro_editor/core/constants/route_paths.dart';
 import 'package:pdf_pro_editor/presentation/screens/home/home_screen.dart';
 import 'package:pdf_pro_editor/presentation/screens/browser/file_browser_screen.dart';
+import 'package:pdf_pro_editor/presentation/screens/browser/recycle_bin_screen.dart';
 import 'package:pdf_pro_editor/presentation/screens/settings/settings_screen.dart';
+import 'package:pdf_pro_editor/presentation/screens/settings/about_screen.dart';
 import 'package:pdf_pro_editor/presentation/screens/viewer/pdf_viewer_screen.dart';
 import 'package:pdf_pro_editor/presentation/screens/tools/merge_screen.dart';
 import 'package:pdf_pro_editor/presentation/screens/tools/split_screen.dart';
@@ -65,7 +67,7 @@ final routerProvider = Provider<GoRouter>((ref) {
         },
       ),
 
-      // ── Tools (pushed, no bottom nav) ──
+      // ── Tools ──
       GoRoute(
         path: RoutePaths.merge,
         parentNavigatorKey: _rootNavigatorKey,
@@ -100,6 +102,20 @@ final routerProvider = Provider<GoRouter>((ref) {
         path: RoutePaths.watermark,
         parentNavigatorKey: _rootNavigatorKey,
         builder: (context, state) => const WatermarkScreen(),
+      ),
+
+      // ── File Management ──
+      GoRoute(
+        path: '/recycle-bin',
+        parentNavigatorKey: _rootNavigatorKey,
+        builder: (context, state) => const RecycleBinScreen(),
+      ),
+
+      // ── About ──
+      GoRoute(
+        path: RoutePaths.about,
+        parentNavigatorKey: _rootNavigatorKey,
+        builder: (context, state) => const AboutScreen(),
       ),
     ],
   );

@@ -3061,6 +3061,7 @@ abstract class _$AppDatabase extends GeneratedDatabase {
   late final BookmarkDao bookmarkDao = BookmarkDao(this as AppDatabase);
   late final OperationHistoryDao operationHistoryDao =
       OperationHistoryDao(this as AppDatabase);
+  late final RecycleBinDao recycleBinDao = RecycleBinDao(this as AppDatabase);
   @override
   Iterable<TableInfo<Table, Object?>> get allTables =>
       allSchemaEntities.whereType<TableInfo<Table, Object?>>();

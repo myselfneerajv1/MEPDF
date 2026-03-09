@@ -10,7 +10,9 @@ import 'package:pdf_pro_editor/data/database/app_database.dart';
 import 'package:pdf_pro_editor/data/database/daos/file_dao.dart';
 import 'package:pdf_pro_editor/data/database/daos/bookmark_dao.dart';
 import 'package:pdf_pro_editor/data/database/daos/operation_history_dao.dart';
+import 'package:pdf_pro_editor/data/database/daos/recycle_bin_dao.dart';
 import 'package:pdf_pro_editor/data/services/file_scanner_service.dart';
+import 'package:pdf_pro_editor/data/services/settings_service.dart';
 
 // ════════════════════════════════════════════
 // DATABASE PROVIDERS
@@ -36,6 +38,11 @@ final operationHistoryDaoProvider = Provider<OperationHistoryDao>((ref) {
   return ref.watch(databaseProvider).operationHistoryDao;
 });
 
+/// Recycle bin DAO
+final recycleBinDaoProvider = Provider<RecycleBinDao>((ref) {
+  return ref.watch(databaseProvider).recycleBinDao;
+});
+
 // ════════════════════════════════════════════
 // SERVICE PROVIDERS
 // ════════════════════════════════════════════
@@ -43,4 +50,9 @@ final operationHistoryDaoProvider = Provider<OperationHistoryDao>((ref) {
 /// File scanner service
 final fileScannerProvider = Provider<FileScannerService>((ref) {
   return FileScannerService(ref.watch(fileDaoProvider));
+});
+
+/// Settings service (Hive-based)
+final settingsProvider = Provider<SettingsService>((ref) {
+  return SettingsService();
 });

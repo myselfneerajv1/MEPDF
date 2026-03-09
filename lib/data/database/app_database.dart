@@ -21,6 +21,7 @@ import 'tables/analytics_entries.dart';
 import 'daos/file_dao.dart';
 import 'daos/bookmark_dao.dart';
 import 'daos/operation_history_dao.dart';
+import 'daos/recycle_bin_dao.dart';
 
 part 'app_database.g.dart';
 
@@ -39,6 +40,7 @@ part 'app_database.g.dart';
     FileDao,
     BookmarkDao,
     OperationHistoryDao,
+    RecycleBinDao,
   ],
 )
 class AppDatabase extends _$AppDatabase {
